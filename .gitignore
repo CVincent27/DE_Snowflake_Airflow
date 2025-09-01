@@ -1,0 +1,28 @@
+# Environnements virtuels
+venv/
+.env/
+__pycache__/
+
+# Fichiers de configuration locaux
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.venv/
+
+# Fichiers de dépendances
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Fichiers de logs et de base de données
+*.log
+*.sqlite
+*.db
+
+# Fichiers d'IDE
+.idea/
+.vscode/
+*.swp
